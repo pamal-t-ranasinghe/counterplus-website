@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CounterPlus | Billing and shop management software</title>
+  <meta name="description" content="CounterPlus is billing and shop management software for Windows: fast billing, stock, credit, purchasing, labels and reports. Four editions: Lite, Basic, Standard and Pro.">
+  <link rel="icon" href="assets/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+<header class="nav" id="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="38" height="38"><span>Counter<b>Plus</b></span></a>
+    <button class="burger" id="burger" aria-label="Menu" aria-expanded="false"><i></i><i></i><i></i></button>
+    <nav class="links" id="links">
+      <a href="#difference">The difference</a>
+      <a href="#features">Features</a>
+      <a href="#tour">Screens</a>
+      <a href="#editions">Editions</a>
+      <a href="#compare">Compare</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn btn-primary btn-sm" href="#contact">Request a demo</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="blob b1"></div><div class="blob b2"></div><div class="blob b3"></div>
+  <div class="wrap hero-in">
+    <span class="pill reveal"><em></em> Made for shops in Sri Lanka</span>
+    <h1 class="reveal">Bill faster.<br>Run your shop <span class="mark"><span class="grad">smarter.</span><svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17 C 70 6, 170 4, 296 12"/></svg></span></h1>
+    <p class="lead reveal">CounterPlus brings billing, stock, credit, purchasing and reports together in one calm, quick Windows program. Sell &middot; Manage &middot; Grow.</p>
+    <div class="cta reveal">
+      <a class="btn btn-primary" href="#contact">Request a demo</a>
+      <a class="btn btn-ghost" href="#tour">See it in action</a>
+    </div>
+    <div class="stage reveal" id="stage">
+      <div class="window main-window">
+        <div class="bar"><i></i><i></i><i></i><span>CounterPlus Pro &middot; Billing</span></div>
+        <img src="assets/pro-billing.webp" alt="CounterPlus billing screen with items on a bill" width="2000" height="1172">
+      </div>
+      <div class="chip c1"><span class="dot ok"></span> Bill saved &amp; printed</div>
+      <div class="chip c2"><span class="dot"></span> Barcode scanned</div>
+      <div class="chip c3"><span class="dot warn"></span> Low stock alert</div>
+    </div>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="track" id="track">
+    <span>Barcode billing</span><span>Receipt printing</span><span>Cash drawer</span><span>Stock control</span><span>Customer credit</span><span>Supplier balances</span><span>Barcode labels</span><span>Quotations</span><span>Profit reports</span><span>Sinhala &amp; Tamil names</span><span>Works offline</span><span>Backups</span>
+  </div>
+</div>
+
+<section class="stats wrap">
+  <div class="stat reveal"><b data-count="4">4</b><span>editions, from a small stall to a mini-mart</span></div>
+  <div class="stat reveal"><b data-count="40" data-suffix="+">40+</b><span>ready-made reports in Pro</span></div>
+  <div class="stat reveal"><b data-count="3">3</b><span>languages for item names: English, Sinhala, Tamil</span></div>
+  <div class="stat reveal"><b data-count="0" data-prefix="No ">No</b><span>internet needed to bill on a single computer</span></div>
+</section>
+
+<section class="section" id="difference">
+  <div class="wrap">
+    <header class="head reveal">
+      <span class="eyebrow">The difference</span>
+      <h2>From scattered books to <span class="blue">one screen</span></h2>
+      <p>Flip the switch and watch a busy counter tidy itself.</p>
+    </header>
+    <div class="switch reveal" role="group" aria-label="Before and after">
+      <button type="button" data-state="before" aria-pressed="true">The old way</button>
+      <button type="button" data-state="after" aria-pressed="false">With CounterPlus</button>
+      <i></i>
+    </div>
+    <div class="mess before reveal" id="mess">
+      <div class="note n1"><b>&#128214; Bill book</b><span>Every bill written by hand</span></div>
+      <div class="note n2"><b>&#129518; Calculator</b><span>Adding up, again and again</span></div>
+      <div class="note n3"><b>&#128211; Credit book</b><span>Who owes what? Search the pages</span></div>
+      <div class="note n4"><b>&#128230; Stock notebook</b><span>Out of date by noon</span></div>
+      <div class="note n5"><b>&#129534; Supplier slips</b><span>Loose papers in a drawer</span></div>
+      <div class="note n6"><b>&#128176; Night count</b><span>The cash never quite matches</span></div>
+      <div class="note n7"><b>&#127991; Price tags</b><span>Written and changed by hand</span></div>
+      <div class="note n8"><b>&#9200; Expiry dates</b><span>Noticed when it is too late</span></div>
+      <div class="note n9"><b>&#128260; Returns</b><span>Struck out and forgotten</span></div>
+      <div class="note n10"><b>&#128184; Expenses</b><span>Small notes that go missing</span></div>
+      <div class="note n11"><b>&#129504; Prices by memory</b><span>A different price each time</span></div>
+      <div class="note n12"><b>&#128222; Reorder calls</b><span>Ordered after it runs out</span></div>
+      <div class="note n13"><b>&#10067; Profit</b><span>A guess at the month end</span></div>
+      <div class="note n14"><b>&#128101; Cashiers</b><span>No record of who sold what</span></div>
+      <div class="note n15"><b>&#128424; Quotations</b><span>Rewritten for every customer</span></div>
+      <div class="one">
+        <img src="assets/logo.png" alt="" width="64" height="64">
+        <h3>Counter<span class="blue">Plus</span></h3>
+        <ul><li>Bills in seconds</li><li>Totals worked out for you</li><li>Every customer&#8217;s balance</li><li>Stock that follows each sale</li><li>Supplier balances in view</li><li>A counter close you can trust</li></ul>
+        <small>Credit and suppliers: Standard and Pro</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section tint" id="live">
+  <div class="wrap live">
+    <div class="reveal">
+      <span class="eyebrow">One sale, everything updated</span>
+      <h2>Watch a sale <span class="blue">flow</span></h2>
+      <p class="muted">Scan the items and the bill builds itself. Save it and the receipt prints, stock goes down and today&#8217;s sales go up.</p>
+      <ol class="flow" id="flow"><li>Scan the items</li><li>Save and print</li><li>Stock and sales update</li></ol>
+    </div>
+    <div class="scene reveal" id="scene" aria-hidden="true">
+      <div class="pos">
+        <div class="scan"><span class="barcode"></span><span class="laser"></span></div>
+        <ul id="lines"></ul>
+        <div class="total"><span>Total</span><b id="total">Rs. 0.00</b></div>
+        <div class="save" id="save">Save &amp; print</div>
+      </div>
+      <div class="side">
+        <div class="printer"><div class="slot"></div><div class="ticket" id="ticket"><b>RECEIPT</b><i></i><i></i><i></i><i class="short"></i></div></div>
+        <div class="widget"><span>Rice 5kg in stock</span><b id="stock">24</b><div class="meter"><i id="meter"></i></div></div>
+        <div class="widget"><span>Today&#8217;s sales</span><div class="bars" id="bars"><i style="--h:35%"></i><i style="--h:52%"></i><i style="--h:44%"></i><i style="--h:68%"></i><i style="--h:58%"></i><i style="--h:62%"></i></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="wrap">
+    <header class="head reveal">
+      <span class="eyebrow">Features</span>
+      <h2>Everything the counter needs, nothing in the way</h2>
+      <p>Each feature below is in at least one edition. The comparison table shows which.</p>
+    </header>
+    <div class="grid" id="featureGrid">
+      <article class="card reveal"><div class="ico">&#128722;</div><h3>Fast billing</h3><p>Scan or type, set the quantity and save. Keyboard shortcuts for every step, several bills open at once, bill discounts and split payments.</p></article>
+      <article class="card reveal"><div class="ico">&#128424;</div><h3>Receipts and hardware</h3><p>58&nbsp;mm and 80&nbsp;mm thermal receipts with your logo, cash drawer, barcode reader, on-screen keyboard and a customer display.</p></article>
+      <article class="card reveal"><div class="ico">&#128230;</div><h3>Stock control</h3><p>Live quantities, low-stock alerts, stock sheet for adding many items, stock count, adjustments with reasons and full history.</p></article>
+      <article class="card reveal"><div class="ico">&#128101;</div><h3>Customers and credit</h3><p>Sell on credit, take part payments, set credit limits, enter old balances and print statements.</p></article>
+      <article class="card reveal"><div class="ico">&#128666;</div><h3>Suppliers and purchasing</h3><p>Record purchases with discounts and free pieces, pay suppliers, return goods and always know what you owe.</p></article>
+      <article class="card reveal"><div class="ico">&#128181;</div><h3>Counter and cash book</h3><p>Open and close the counter, count the drawer, record expenses and see every cash movement in one list.</p></article>
+      <article class="card reveal"><div class="ico">&#127991;</div><h3>Barcode labels</h3><p>Print your own labels on a roll or A4 sheet, with price, made-on and best-before dates and your own words.</p></article>
+      <article class="card reveal"><div class="ico">&#128221;</div><h3>Quotations and wholesale</h3><p>Prepare quotations, turn them into bills and sell at wholesale prices with one tick.</p></article>
+      <article class="card reveal"><div class="ico">&#128200;</div><h3>Reports and profit</h3><p>Daily summary, sales, stock, customer and supplier reports with graphs and Excel export. Pro adds true profit.</p></article>
+      <article class="card reveal"><div class="ico">&#128274;</div><h3>Users and control</h3><p>Admin and cashier logins. Pro adds custom roles, admin-password approvals and an activity log.</p></article>
+      <article class="card reveal"><div class="ico">&#128483;</div><h3>Sinhala and Tamil</h3><p>Save item names in Sinhala and Tamil, type them with English letters, and print them on the bill.</p></article>
+      <article class="card reveal"><div class="ico">&#9729;</div><h3>Safe and up to date</h3><p>Daily backups, one-click restore and updates from inside the program. Your data stays on your computer.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section tint" id="tour">
+  <div class="wrap">
+    <header class="head reveal">
+      <span class="eyebrow">Screens</span>
+      <h2>See the real product</h2>
+      <p>Screenshots from CounterPlus with sample data for a made-up shop.</p>
+    </header>
+    <div class="tabs reveal" role="tablist" id="tabs">
+      <button role="tab" aria-selected="true" data-img="pro-billing" data-title="Billing" data-text="Items, quantities and totals on one screen, with the customer, discount and payment at the side.">Billing</button>
+      <button role="tab" aria-selected="false" data-img="pro-inventory" data-title="Inventory" data-text="Stock value, low-stock warnings, suppliers and every action one click away.">Inventory</button>
+      <button role="tab" aria-selected="false" data-img="pro-customers" data-title="Customer credit" data-text="Who owes, how much, on which bills, and a button to receive the money.">Credit</button>
+      <button role="tab" aria-selected="false" data-img="pro-purchasing" data-title="Purchasing" data-text="Enter a supplier's bill once and stock, costs and balances follow.">Purchasing</button>
+      <button role="tab" aria-selected="false" data-img="pro-summary" data-title="Sales summary" data-text="The whole day at a glance: money collected, credit given, cashiers and top items.">Day summary</button>
+      <button role="tab" aria-selected="false" data-img="pro-profit" data-title="Profit" data-text="From sales down to pure profit, with every deduction shown.">Profit</button>
+      <button role="tab" aria-selected="false" data-img="pro-reports" data-title="Reports" data-text="Pick a report and a period, read the graph, export to Excel.">Reports</button>
+      <button role="tab" aria-selected="false" data-img="pro-labels" data-title="Barcode labels" data-text="Choose the label size, check the live preview, print.">Labels</button>
+      <button role="tab" aria-selected="false" data-img="pro-bills" data-title="Bills" data-text="Find, reprint, return or cancel any bill.">Bills</button>
+    </div>
+    <div class="viewer reveal">
+      <div class="window">
+        <div class="bar"><i></i><i></i><i></i><span id="vTitle">Billing</span></div>
+        <button class="zoom" id="zoom" aria-label="Enlarge the screenshot"><img id="vImg" src="assets/pro-billing.webp" alt="CounterPlus Billing screen" width="2000" height="1172"></button>
+      </div>
+      <p class="caption" id="vText">Items, quantities and totals on one screen, with the customer, discount and payment at the side.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="editions">
+  <div class="wrap">
+    <header class="head reveal">
+      <span class="eyebrow">Editions</span>
+      <h2>Start with what you need today</h2>
+      <p>Four editions of the same friendly program.</p>
+    </header>
+
+    <div class="editions">
+      <article class="edition reveal">
+        <span class="badge lite">LITE</span>
+        <h3>Just billing</h3>
+        <p class="for">Food stalls, salons and very small shops</p>
+        <ul><li>Price list with barcodes</li><li>Billing, discount, receipts</li><li>Bill history and day total</li><li>No stock keeping</li></ul>
+        <a class="btn btn-ghost" href="#contact">Ask about Lite</a>
+      </article>
+      <article class="edition reveal">
+        <span class="badge basic">BASIC</span>
+        <h3>Billing with stock</h3>
+        <p class="for">Small retail shops</p>
+        <ul><li>Everything in Lite</li><li>Stock, count and alerts</li><li>Returns and counter closing</li><li>Labels, Admin and Cashier</li></ul>
+        <a class="btn btn-ghost" href="#contact">Ask about Basic</a>
+      </article>
+      <article class="edition featured reveal">
+        <span class="ribbon">Popular choice</span>
+        <span class="badge standard">STANDARD</span>
+        <h3>Run the business</h3>
+        <p class="for">Groceries and hardware shops with credit customers</p>
+        <ul><li>Everything in Basic</li><li>Customer credit and suppliers</li><li>Expenses, cash book, quotations</li><li>Reports and customer display</li></ul>
+        <a class="btn btn-primary" href="#contact">Ask about Standard</a>
+      </article>
+      <article class="edition reveal">
+        <span class="badge pro">PRO</span>
+        <h3>Full control</h3>
+        <p class="for">Mini-marts, wholesalers, several counters</p>
+        <ul><li>Everything in Standard</li><li>Batches, expiry and profit</li><li>Discount rules, custom roles</li><li>Shared server, several counters</li></ul>
+        <a class="btn btn-ghost" href="#contact">Ask about Pro</a>
+      </article>
+    </div>
+
+    <div class="shots-row">
+      <figure class="reveal"><img src="assets/lite-billing.webp" alt="CounterPlus Lite billing screen" loading="lazy" width="2000" height="1172"><figcaption><span class="badge lite">LITE</span> Billing from a price list</figcaption></figure>
+      <figure class="reveal"><img src="assets/basic-inventory.webp" alt="CounterPlus Basic inventory screen" loading="lazy" width="2000" height="1172"><figcaption><span class="badge basic">BASIC</span> Inventory</figcaption></figure>
+      <figure class="reveal"><img src="assets/standard-customers.webp" alt="CounterPlus Standard customer credit screen" loading="lazy" width="2000" height="1172"><figcaption><span class="badge standard">STANDARD</span> Customer credit</figcaption></figure>
+      <figure class="reveal"><img src="assets/pro-profit.webp" alt="CounterPlus Pro profit screen" loading="lazy" width="2000" height="1172"><figcaption><span class="badge pro">PRO</span> Profit</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="shops">
+  <div class="wrap">
+    <header class="head reveal"><span class="eyebrow">Shops</span><h2>Fits the way <span class="blue">your shop</span> sells</h2><p>A starting suggestion. We will help you choose.</p></header>
+    <div class="shops">
+      <div class="shop reveal"><i>&#127857;</i><b>Food stall &amp; take-away</b><span class="badge lite">LITE</span></div>
+      <div class="shop reveal"><i>&#128136;</i><b>Salon &amp; services</b><span class="badge lite">LITE</span></div>
+      <div class="shop reveal"><i>&#128218;</i><b>Stationery &amp; gifts</b><span class="badge basic">BASIC</span></div>
+      <div class="shop reveal"><i>&#128241;</i><b>Mobile &amp; accessories</b><span class="badge basic">BASIC</span></div>
+      <div class="shop reveal"><i>&#128722;</i><b>Grocery</b><span class="badge standard">STANDARD</span></div>
+      <div class="shop reveal"><i>&#128295;</i><b>Hardware</b><span class="badge standard">STANDARD</span></div>
+      <div class="shop reveal"><i>&#128138;</i><b>Pharmacy (expiry dates)</b><span class="badge pro">PRO</span></div>
+      <div class="shop reveal"><i>&#127980;</i><b>Mini-mart &amp; wholesale</b><span class="badge pro">PRO</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section tint" id="compare">
+  <div class="wrap">
+    <header class="head reveal">
+      <span class="eyebrow">Compare</span>
+      <h2>Feature by feature</h2>
+    </header>
+    <label class="toggle reveal"><input type="checkbox" id="onlyDiff"> <span>Show only what differs between editions</span></label>
+    <div class="table-wrap reveal">
+      <table id="table">
+        <thead><tr><th>Feature</th><th><span class="badge lite">LITE</span></th><th><span class="badge basic">BASIC</span></th><th><span class="badge standard">STANDARD</span></th><th><span class="badge pro">PRO</span></th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <header class="head reveal"><span class="eyebrow">Getting started</span><h2>Selling in three steps</h2></header>
+    <ol class="steps reveal">
+      <li class="reveal"><h3>Install</h3><p>Run the installer on a Windows computer and create your administrator password.</p></li>
+      <li class="reveal"><h3>Add your items</h3><p>Type them, scan their barcodes, or use the stock sheet to enter many at once.</p></li>
+      <li class="reveal"><h3>Start billing</h3><p>Connect your receipt printer and scanner, choose them in Settings and sell.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section tint" id="faq">
+  <div class="wrap narrow">
+    <header class="head reveal"><span class="eyebrow">FAQ</span><h2>Questions shop owners ask</h2></header>
+    <details class="reveal"><summary>Does it work without internet?</summary><p>Yes. On a single computer your data is kept locally and billing needs no internet. Pro can also share one server between several counters, and keeps billing if the connection drops. Internet is needed only to download updates.</p></details>
+    <details class="reveal"><summary>What computer do I need?</summary><p>A 64-bit Windows computer. A thermal receipt printer, barcode scanner, cash drawer and second screen are optional.</p></details>
+    <details class="reveal"><summary>Can I start small and move up later?</summary><p>Talk to us before you choose. Each edition is a separate program with its own data, so ask us about moving your data when you upgrade.</p></details>
+    <details class="reveal"><summary>Can my bills be in Sinhala or Tamil?</summary><p>Item names can be saved in Sinhala and Tamil and printed on the bill in the language you choose. The program's own screens are in English.</p></details>
+    <details class="reveal"><summary>How are updates delivered?</summary><p>The program checks for a newer version and installs it when you say so. Your data stays.</p></details>
+    <details class="reveal"><summary>What does it cost?</summary><p>The price depends on the edition, setup and training. Send us a message for a quote.</p></details>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <h2>See CounterPlus in your shop</h2>
+        <p>Tell us about your shop and we will show you the edition that fits.</p>
+        <ul class="ways"><li><span>Phone / WhatsApp</span><b id="cPhone"></b></li><li><span>Email</span><b id="cEmail"></b></li></ul>
+      </div>
+      <form id="form" novalidate>
+        <label>Your name<input name="name" required autocomplete="name"></label>
+        <label>Shop name<input name="shop" autocomplete="organization"></label>
+        <label>Phone<input name="phone" required inputmode="tel" autocomplete="tel"></label>
+        <label>Edition<select name="edition"><option>Not sure yet</option><option>Lite</option><option>Basic</option><option>Standard</option><option>Pro</option></select></label>
+        <button class="btn btn-primary" type="submit">Request a demo</button>
+        <p class="note" id="formNote" role="status"></p>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top"><img src="assets/logo.png" alt="" width="32" height="32"><span>Counter<b>Plus</b></span></a>
+    <span>Sell &middot; Manage &middot; Grow</span>
+    <span>&copy; <span id="year">2026</span> CounterPlus</span>
+  </div>
+</footer>
+
+<a class="up" id="up" href="#top" aria-label="Back to top">&#8593;</a>
+<dialog class="lightbox" id="lightbox"><img id="lbImg" alt=""><button id="lbClose" aria-label="Close">&times;</button></dialog>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
